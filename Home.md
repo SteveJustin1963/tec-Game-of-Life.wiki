@@ -1,3 +1,7 @@
+## analyse
+- https://github.com/bchiha/TEC-1D-Stuff/blob/master/code/games/Game_of_life.z80
+
+
  This is assembly code for multiplexing an 8x8 display. The display is assumed to be connected to a microcontroller or similar device that can output data to the display. Here is a breakdown of what each line of code does:
 
 ```
