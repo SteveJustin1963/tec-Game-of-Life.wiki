@@ -33,7 +33,7 @@ S83:
 ```
 Overall, this code appears to implement a simple multiplexing scheme for an 8x8 display. It loops through 128 scans of the display, each time outputting the value of one byte of display data to the display and incrementing the display driver to the next byte. It uses a counter (B) to keep track of which byte of display data it is currently outputting, and shifts this counter left by one bit each time it advances to the next byte of display data. This allows it to cycle through all 64 bytes of display data in a repeating pattern, effectively displaying all 64 pixels on the display.
 
-## ewrite and simplify this code ?
+##  simplify this code ?
 Certainly! Here's a simplified version of the code that accomplishes the same thing:
 ```
 SCAN:
